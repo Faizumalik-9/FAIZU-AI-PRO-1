@@ -1,0 +1,7 @@
+body { margin:0; font-family:Arial; background:#0F1117; color:#fff; }
+.app { max-width:520px; margin:0 auto; padding:10px; }
+header { padding:15px; background:#181C27; text-align:center; border-radius:8px; margin-bottom:10px; }
+#chat { min-height:400px; background:#1F2335; border-radius:8px; padding:10px; overflow-y:auto; }
+.ibar { display:flex; gap:5px; margin-top:10px; }
+#inp { flex:1; border-radius:5px; padding:8px; border:none; }
+#sbtn { border:none; background:#6C63FF; color:#fff; padding:8px 16px; border-radius:5px; cursor:pointer; }
